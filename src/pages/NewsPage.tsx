@@ -2,7 +2,10 @@ import { useLayoutEffect, useRef, type CSSProperties } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { gsap } from 'gsap'
 
-import { NEWS, type NewsCategory, type NewsItem } from '../data/news'
+import { NEWS as ALL_NEWS, type NewsCategory, type NewsItem } from '../data/news'
+
+/* items marked noTicket live on the programmes page only */
+const NEWS = ALL_NEWS.filter((n) => !n.noTicket)
 
 import './NewsPage.css'
 

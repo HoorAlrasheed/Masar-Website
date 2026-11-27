@@ -38,7 +38,23 @@ type VisitExperience = {
   location: string
 }
 
-type Experience = SessionExperience | VisitExperience
+type WorkshopExperience = {
+  id: string
+  kind: 'workshop'
+  image: string
+  title: string
+  guests: Guest[]
+  about: string
+  location: string
+}
+
+type Experience = SessionExperience | VisitExperience | WorkshopExperience
+
+const KIND_LABEL: Record<Experience['kind'], string> = {
+  session: 'جلسة حوارية',
+  visit: 'زيارة',
+  workshop: 'ورشة عمل',
+}
 
 /* -----------------------------------------------------------------
    REAL DATA — مسار's actual 7 experiences, transcribed from the
@@ -47,6 +63,26 @@ type Experience = SessionExperience | VisitExperience
    readability; no facts, names, or figures were changed or invented.
    ----------------------------------------------------------------- */
 const EXPERIENCES: Experience[] = [
+  {
+    id: 'workshop-2',
+    kind: 'workshop',
+    image: '/news/awaed-workshop.jpg',
+    title: 'أين تذهب أموالك؟',
+    guests: [],
+    about:
+      'ورشة عمل كشفت خفايا عالم المال والاستثمار، بدءًا من أولى الخطوات الاستثمارية، مرورًا بالتعرّف على المنتجات المالية ومخاطرها، وصولًا إلى الأسئلة التفاعلية والجوائز.',
+    location: 'مدارس نيار',
+  },
+  {
+    id: 'workshop-1',
+    kind: 'workshop',
+    image: '/news/zid-workshop.jpg',
+    title: 'من فكرة إلى نموذج أولي',
+    guests: [{ name: 'م. عبدالرحمن الناشري', role: 'مقدّم البرنامج' }],
+    about:
+      'برنامج من ورشتين على مدى يومين، تعلّم فيه المشاركون كيف يفكّرون مع الذكاء الاصطناعي لتحويل أفكارهم إلى تصوّر لحل تقني، ثم بنوا نماذج أولية قابلة للتجربة والعرض.',
+    location: 'مقر شركة زد — الرياض',
+  },
   {
     id: 'session-1',
     kind: 'session',
@@ -595,7 +631,7 @@ export default function ExperiencesSection() {
                   onClick={() => handleCardClick(exp.id)}
                   role="button"
                   tabIndex={0}
-                  aria-label={exp.kind === 'session' ? `جلسة حوارية: ${exp.title}` : `زيارة: ${exp.title}`}
+                  aria-label={`${KIND_LABEL[exp.kind]}: ${exp.title}`}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       e.preventDefault()
@@ -618,10 +654,10 @@ export default function ExperiencesSection() {
                     <i className="exp-card-shade" aria-hidden="true" />
                     <div className="exp-card-body">
                       <span className="exp-card-kind">
-                        {exp.kind === 'session' ? 'جلسة حوارية' : 'زيارة'}
+                        {KIND_LABEL[exp.kind]}
                       </span>
                       <span className="exp-card-title">{exp.title}</span>
-                      {exp.kind === 'session' && (
+                      {exp.kind !== 'visit' && exp.guests.length > 0 && (
                         <span className="exp-card-guest">
                           مع {exp.guests.map((g) => g.name).join(' و')}
                         </span>
@@ -696,14 +732,14 @@ export default function ExperiencesSection() {
 
             <div className="exp-details-content">
               <span className="exp-details-kind">
-                {openExperience.kind === 'session' ? 'جلسة حوارية' : 'زيارة'}
+                {KIND_LABEL[openExperience.kind]}
               </span>
               <h3 className="exp-details-title">{openExperience.title}</h3>
 
-              {openExperience.kind === 'session' ? (
+              {openExperience.kind !== 'visit' ? (
                 <>
                   <div className="exp-details-guests">
-                    {openExperience.moderator && (
+                    {openExperience.kind === 'session' && openExperience.moderator && (
                       <div className="exp-details-guest">
                         <span className="exp-details-guest-role-tag">المحاور</span>
                         <span className="exp-details-guest-name">{openExperience.moderator.name}</span>
