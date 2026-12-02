@@ -41,8 +41,6 @@ export const LEADERSHIP = {
 
 /* ---------- مستشار المبادرة (shown under the president and deputy) ---------- */
 export const ADVISORS: Person[] = [
-  { name: 'محمد خالد المرشدي', role: 'مسؤول المبادرات', linkedin: '', image: '' },
-  { name: 'هيا شافي آل شافي', role: 'مستشارة المبادرة', linkedin: '', image: '' },
   { name: 'فيصل علي الحماد', role: 'مستشار المبادرة', linkedin: '', image: '' },
 ]
 
@@ -66,13 +64,12 @@ export const DEPARTMENTS: Department[] = [
           { name: 'لين خالد الشهري', linkedin: 'https://www.linkedin.com/in/leen-alshehri-05427438a', image: '' },
           { name: 'رغد فهد بن سدره', linkedin: 'https://www.linkedin.com/in/%D8%B1%D8%BA%D8%AF-%D8%A8%D9%86-%D8%B3%D8%AF%D8%B1%D9%87-2a5a98266', image: '' },
           { name: 'الجوري ثامر بن طلحه', linkedin: '', image: '' },
-          { name: 'ربى بندر الدعجاني', linkedin: '', image: '' },
         ],
       },
       {
         id: 'follow-up',
         name: 'لجنة المتابعة',
-        lead: { name: 'فجر فهد بن حسن', role: 'قائدة اللجنة', linkedin: 'https://www.linkedin.com/in/fajer-binhassan-3760b3313', image: '' },
+        lead: null,
         deputy: null,
         members: [
           { name: 'فرح مسفر العتيبي', linkedin: 'https://www.linkedin.com/in/%D9%81%D8%B1%D8%AD-%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D8%A8%D9%8A-2a8364384', image: '' },
@@ -85,14 +82,14 @@ export const DEPARTMENTS: Department[] = [
   {
     id: 'pr',
     name: 'إدارة العلاقات العامة',
-    lead: { name: 'راكان خالد العتيبي', role: 'قائد الإدارة', linkedin: 'https://www.linkedin.com/in/rakan-alotaibi-a941ab376', image: '' },
-    deputy: { name: 'عبدالرحمن علي القحطاني', role: 'نائب الإدارة', linkedin: '', image: '' },
+    lead: { name: 'لينا سليمان أباالخيل', role: 'قائدة الإدارة', linkedin: '', image: '' },
+    deputy: { name: 'علياء علي العيسى', role: 'نائبة الإدارة', linkedin: '', image: '' },
     committees: [
       {
         id: 'partnerships',
         name: 'لجنة الشراكات',
         lead: { name: 'جود عبدالعزيز البراك', role: 'قائدة اللجنة', linkedin: 'https://www.linkedin.com/in/joudaz', image: '' },
-        deputy: { name: 'غاده سيف القحطاني', role: 'نائبة اللجنة', linkedin: 'https://www.linkedin.com/in/ghada-alqahtani-3a2b773a8', image: '' },
+        deputy: null,
         members: [
           { name: 'غدي شرف الصاملي', linkedin: '', image: '' },
           { name: 'جنى ابراهيم الصيخان', linkedin: 'https://www.linkedin.com/in/janalsaikhan', image: '' },
@@ -100,7 +97,6 @@ export const DEPARTMENTS: Department[] = [
           { name: 'لينا محمد الناهض', linkedin: 'https://www.linkedin.com/in/leena-alnahed-509a26288', image: '' },
           { name: 'جنان عبدالعزيز البراك', linkedin: '', image: '' },
           { name: 'همس عادل العنزي', linkedin: 'https://www.linkedin.com/in/hams-alanzi-152173390', image: '' },
-          { name: 'رتاج خالد الحارثي', linkedin: 'https://www.linkedin.com/in/retaj-alharthi-251b6a323', image: '' },
           { name: 'خالد حمدان الشمري', linkedin: 'https://www.linkedin.com/in/khalid-alshammari-3553932ab', image: '' },
           { name: 'ريف علي الشهري', linkedin: '', image: '' },
           { name: 'الجوهرة بنت منصور السليطين', linkedin: '', image: '' },
@@ -108,14 +104,14 @@ export const DEPARTMENTS: Department[] = [
           { name: 'عبدالرحمن علي العضاض', linkedin: '', image: '' },
           { name: 'دانية حزام الدوسري', linkedin: '', image: '' },
           { name: 'لطيفة عبدالعزيز العروان', linkedin: 'https://www.linkedin.com/in/latifa-alarwan', image: '' },
-          { name: 'ليان عبدالعزيز بن عنيّق', linkedin: '', image: '' },
           { name: 'عبدالعزيز خالد العتيبي', linkedin: '', image: '' },
+          { name: 'ليان عبدالعزيز بن عنيّق', linkedin: '', image: '' },
         ],
       },
       {
         id: 'collaborations',
         name: 'لجنة التعاونات',
-        lead: null,
+        lead: { name: 'لانا اسماعيل آل مشيط', role: 'قائدة اللجنة', linkedin: '', image: '' },
         deputy: { name: 'ميس تركي الشهري', role: 'نائبة اللجنة', linkedin: 'https://www.linkedin.com/in/mays-alshehri-13846733a', image: '' },
         members: [
           { name: 'العذوب عبدالعزيز بن نحيت', linkedin: '', image: '' },
@@ -124,9 +120,9 @@ export const DEPARTMENTS: Department[] = [
           { name: 'جنى عبدالإله التونسي', linkedin: '', image: '' },
           { name: 'فيصل عبدالعزيز بن معمر', linkedin: '', image: '' },
           { name: 'عبدالله بدر العتيبي', linkedin: 'https://www.linkedin.com/in/abdullah-alotaibi-a68b69379', image: '' },
-          { name: 'ندى خالد الكريداء', linkedin: 'https://www.linkedin.com/in/%D9%86%D8%AF%D9%89-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AF%D8%A7%D8%A1-037028387', image: '' },
-          { name: 'سديم وليد الشقاري', linkedin: '', image: '' },
           { name: 'فواز فرحان العنزي', linkedin: '', image: '' },
+          { name: 'سديم وليد الشقاري', linkedin: '', image: '' },
+          { name: 'ندى خالد الكريداء', linkedin: 'https://www.linkedin.com/in/%D9%86%D8%AF%D9%89-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%AF%D8%A7%D8%A1-037028387', image: '' },
         ],
       },
     ],
@@ -141,9 +137,8 @@ export const DEPARTMENTS: Department[] = [
         id: 'coverage',
         name: 'لجنة التغطيات والمونتاج',
         lead: { name: 'لجين عبدالله العريفي', role: 'قائدة اللجنة', linkedin: 'https://www.linkedin.com/in/lujain-alarifi-8983a531b', image: '' },
-        deputy: null,
+        deputy: { name: 'ليان مصلح العتيبي', role: 'نائبة اللجنة', linkedin: 'https://www.linkedin.com/in/layan-al-otaibi-b7522734a', image: '' },
         members: [
-          { name: 'ليان مصلح العتيبي', linkedin: 'https://www.linkedin.com/in/layan-al-otaibi-b7522734a', image: '' },
           { name: 'العنود محمد الماضي', linkedin: 'https://www.linkedin.com/in/alanoud-almadhi-34643527b', image: '' },
           { name: 'رنيم ممدوح الزعاقي', linkedin: '', image: '' },
           { name: 'لمى محمد الماضي', linkedin: 'https://www.linkedin.com/in/lama-a-3b5802324', image: '' },
@@ -154,12 +149,14 @@ export const DEPARTMENTS: Department[] = [
           { name: 'رغد نايف السبيعي', linkedin: '', image: '' },
           { name: 'مشعل بن محمد الحميضي', linkedin: '', image: '' },
           { name: 'شروق باتل محمد', linkedin: '', image: '' },
+          { name: 'ماهر محمد باجابر', linkedin: '', image: '' },
+          { name: 'خالد وليد الشمالي', linkedin: '', image: '' },
         ],
       },
       {
         id: 'design',
         name: 'لجنة التصاميم والهوية البصرية',
-        lead: { name: 'هند بدر المرسال', role: 'قائدة اللجنة', linkedin: 'https://www.linkedin.com/in/hind-bader-116884331', image: '' },
+        lead: null,
         deputy: { name: 'ريوف عويف العتيبي', role: 'نائبة اللجنة', linkedin: '', image: '' },
         members: [
           { name: 'جوليان عايد العنزي', linkedin: 'https://www.linkedin.com/in/%D8%AC%D9%88%D9%84%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D9%86%D8%B2%D9%8A-7a5a91422', image: '' },
@@ -174,6 +171,13 @@ export const DEPARTMENTS: Department[] = [
           { name: 'جود عبدالله مطرد', linkedin: '', image: '' },
           { name: 'الجود سعد آل حمود', linkedin: '', image: '' },
           { name: 'يمان محمد محمود', linkedin: '', image: '' },
+          { name: 'نجلاء فواز العتيبي', linkedin: '', image: '' },
+          { name: 'آيات مركي الرويلي', linkedin: '', image: '' },
+          { name: 'غالية بنت محمد القحطاني', linkedin: '', image: '' },
+          { name: 'عبدالعزيز عبدالله الدباس', linkedin: '', image: '' },
+          { name: 'جوري محمد العتيبي', linkedin: '', image: '' },
+          { name: 'جوهرة عثمان العثيمين', linkedin: '', image: '' },
+          { name: 'مشاعل عبدالعزيز بن خميس', linkedin: '', image: '' },
         ],
       },
       {
@@ -202,10 +206,9 @@ export const DEPARTMENTS: Department[] = [
           { name: 'افراح فهد السهلي', linkedin: '', image: '' },
           { name: 'غلا خالد العتيبي', linkedin: '', image: '' },
           { name: 'ميلاف نواف القحطاني', linkedin: '', image: '' },
-          { name: 'دينا منصور العنزي', linkedin: '', image: '' },
-          { name: 'شهد بنت عبدالرحمن العليوي', linkedin: '', image: '' },
           { name: 'دلال خالد الحقان', linkedin: '', image: '' },
           { name: 'جنى حسين المطيري', linkedin: '', image: '' },
+          { name: 'هند ماجد المحبوب', linkedin: '', image: '' },
         ],
       },
     ],
@@ -222,6 +225,7 @@ export const DEPARTMENTS: Department[] = [
         lead: { name: 'شهد مشعل اباحسين', role: 'قائدة اللجنة', linkedin: 'https://www.linkedin.com/in/shahad-abahussain-3b13b23a9', image: '' },
         deputy: null,
         members: [
+          { name: 'هتون منصور اللحيدان', linkedin: '', image: '' },
           { name: 'ريما عبدالله ال مبارك', linkedin: 'https://www.linkedin.com/in/reema-abdullah-almubarak-520603338', image: '' },
           { name: 'عبدالمجيد نايف الزهراني', linkedin: 'https://www.linkedin.com/in/abdulmajeed-al-zahrani-67862920a', image: '' },
           { name: 'سعود يوسف العامر', linkedin: '', image: '' },
@@ -230,8 +234,6 @@ export const DEPARTMENTS: Department[] = [
           { name: 'جود سعيد السعيد', linkedin: 'https://www.linkedin.com/in/joud-saeed-325534350', image: '' },
           { name: 'رند حسين الشرهان', linkedin: '', image: '' },
           { name: 'رنيم عمر التويجري', linkedin: 'https://www.linkedin.com/in/raneem-altwaijri-7398b52b0', image: '' },
-          { name: 'مها محمد السعيدان', linkedin: '', image: '' },
-          { name: 'رنا تركي ال خشيل', linkedin: 'https://www.linkedin.com/in/rana-alkhushail', image: '' },
           { name: 'تميم صالح السلامة', linkedin: 'https://www.linkedin.com/in/tamim-alsalamah-902017303', image: '' },
           { name: 'عبدالرحمن ريس الريس', linkedin: '', image: '' },
           { name: 'عبدالله عبدالمحسن الخميس', linkedin: 'https://www.linkedin.com/in/abdullah-alkhamis-3556b6384', image: '' },
@@ -242,7 +244,8 @@ export const DEPARTMENTS: Department[] = [
           { name: 'نواف بن عبدالله آل رشود', linkedin: 'https://www.linkedin.com/in/nafalrshoud', image: '' },
           { name: 'ريما زياد الخليفة', linkedin: 'https://www.linkedin.com/in/reema-alkhalifah-455969284', image: '' },
           { name: 'ناصر عبدالعزيز ناصر بن عمهوج', linkedin: '', image: '' },
-          { name: 'هتون منصور اللحيدان', linkedin: '', image: '' },
+          { name: 'ليال عبيد الحربي', linkedin: '', image: '' },
+          { name: 'علي محمد القحطاني', linkedin: '', image: '' },
         ],
       },
       {
@@ -267,6 +270,7 @@ export const DEPARTMENTS: Department[] = [
           { name: 'لينا محمد التويجري', linkedin: 'https://www.linkedin.com/in/leena-mohammed-1aa585432', image: '' },
           { name: 'إبراهيم محمد اللحيدان', linkedin: '', image: '' },
           { name: 'سعود سلطان العتيبي', linkedin: 'https://www.linkedin.com/in/saud-sultan-alotaibi-9502852a9', image: '' },
+          { name: 'لينا ابراهيم العبدالقادر', linkedin: '', image: '' },
         ],
       },
     ],
